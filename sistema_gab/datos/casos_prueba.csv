@@ -1,0 +1,9 @@
+caso,descripcion,cantidad_gabinetes,alcanza_material,cumple_stock_minimo,minutos_secuencial,minutos_flujo_continuo,puntos_inspeccion
+T01,Pedido PED-0101 (caso del examen),20,Sí,No,1000,278,3
+T02,Un solo gabinete,1,Sí,No,50,50,3
+T03,Pedido pequeño,5,Sí,No,250,98,3
+T04,Un gabinete más que la lámina disponible,76,No,No,3800,950,3
+T05,Pedido mayor que la pintura disponible,161,No,No,8050,1970,3
+T06,Límite exacto de lámina (450 kg / 6 kg),75,Sí,No,3750,938,3
+T07,Pedido grande,100,No,No,5000,1238,3
+T08,Cantidad cero,0,Sí,No,0,0,3

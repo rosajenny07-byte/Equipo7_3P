@@ -1,0 +1,4 @@
+id_ruta,origen,destino,distancia_km,dias_entrega
+RUT-01,Celaya,León,130,1
+RUT-02,Celaya,Irapuato,70,1
+RUT-03,Celaya,Querétaro,50,1

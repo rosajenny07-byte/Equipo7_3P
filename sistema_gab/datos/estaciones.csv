@@ -1,0 +1,7 @@
+estacion,nombre,secuencia,tiempo_min_unidad,requiere_inspeccion
+EST-01,Corte de lámina,1,6,No
+EST-02,Doblez,2,8,No
+EST-03,Soldadura y armado,3,12,Sí
+EST-04,Pintura electrostática,4,10,Sí
+EST-05,Ensamble eléctrico,5,9,No
+EST-06,Inspección final y empaque,6,5,Sí
